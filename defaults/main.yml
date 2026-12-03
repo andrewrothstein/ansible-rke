@@ -1,6 +1,6 @@
 ---
 # defaults file for rke
-rke_ver: v1.8.3
+rke_ver: v1.8.14
 rke_mirror: https://github.com/rancher/rke/releases/download
 rke_arch_map:
   386: 386
@@ -1101,3 +1101,146 @@ rke_checksums:
     windows-386: sha256:c32321be0f793a0dd56f4040aa583d65ecb2cfdb2502ecf945c1bb9b202e7ab7
     # https://github.com/rancher/rke/releases/download/v1.8.3/rke_windows-amd64.exe
     windows-amd64: sha256:4ac499e32bee0ab22461dcf9df1daec12284ea7ee12007dd1b798c8617257379
+  v1.8.4:
+    # https://github.com/rancher/rke/releases/download/v1.8.4/rke_linux-amd64
+    linux-amd64: sha256:564795330201be0113094872bb3180b51fdb2e16c4bceade534972cdcb96f2e1
+    # https://github.com/rancher/rke/releases/download/v1.8.4/rke_linux-arm
+    linux-arm: sha256:86d817ef3864771291444cc9b63d142d20f8c285f127536e9d8ed66dc2321807
+    # https://github.com/rancher/rke/releases/download/v1.8.4/rke_linux-arm64
+    linux-arm64: sha256:cabc7979af2a332b2ec332d25fdc76d82cc58eb4a554f429a9897e6385b1a743
+    # https://github.com/rancher/rke/releases/download/v1.8.4/rke_darwin-amd64
+    darwin-amd64: sha256:778ec971ee3bebf626322d2103c2abec40b1797e21d45d484bd5f33aa12db1f0
+    # https://github.com/rancher/rke/releases/download/v1.8.4/rke_windows-386.exe
+    windows-386: sha256:c67b9189dce8309be8d0f2db915c603f120ae709b98fce8a510eba0a9167a672
+    # https://github.com/rancher/rke/releases/download/v1.8.4/rke_windows-amd64.exe
+    windows-amd64: sha256:9274b27409c2f02cb9e1f044f97b8e57516edef7b7dee41c69adf3c81fcd5c47
+  v1.8.5:
+    # https://github.com/rancher/rke/releases/download/v1.8.5/rke_linux-amd64
+    linux-amd64: sha256:0a0653298048c73e546fd5deadb6f4faa229ff61111d718f175580823f57013c
+    # https://github.com/rancher/rke/releases/download/v1.8.5/rke_linux-arm
+    linux-arm: sha256:47687408882989f535c0645ce7337707bda154e476b3e2317465f0d2b8d9fcc6
+    # https://github.com/rancher/rke/releases/download/v1.8.5/rke_linux-arm64
+    linux-arm64: sha256:c026435b2ba8379f84bbb506bd5f2bd0ee0bbe2c4d51f8fa7a842044d1e11883
+    # https://github.com/rancher/rke/releases/download/v1.8.5/rke_darwin-amd64
+    darwin-amd64: sha256:d65aa0f5dcd3209429e3df6a6bdbbe85013b221eceb82cd3b24a26a9c91dba91
+    # https://github.com/rancher/rke/releases/download/v1.8.5/rke_windows-386.exe
+    windows-386: sha256:ebd2716bac50c0365beb18882518fa0991afea5a6573eb911b7c28d4165acaf4
+    # https://github.com/rancher/rke/releases/download/v1.8.5/rke_windows-amd64.exe
+    windows-amd64: sha256:4126a24523279f13cfb93f87de640797708542d62d2181cd0c00f755a44c545e
+  v1.8.6:
+    # https://github.com/rancher/rke/releases/download/v1.8.6/rke_linux-amd64
+    linux-amd64: sha256:d0e056cb489a3bee5e5cc85a52077cc26a721c3eb06846d1e5835ac84f8a7688
+    # https://github.com/rancher/rke/releases/download/v1.8.6/rke_linux-arm
+    linux-arm: sha256:a31b84789d78e8e71b15c6aba70d90573eee6bf551d0be41db9a5616fd5350c3
+    # https://github.com/rancher/rke/releases/download/v1.8.6/rke_linux-arm64
+    linux-arm64: sha256:8c01e9dce9370549862a81f4fd3e23492194dc2510fd1820fc5f0846904b0615
+    # https://github.com/rancher/rke/releases/download/v1.8.6/rke_darwin-amd64
+    darwin-amd64: sha256:79088dc96109b63784528f90128387fd3af8180f706518b03030b3f7e043ded4
+    # https://github.com/rancher/rke/releases/download/v1.8.6/rke_windows-386.exe
+    windows-386: sha256:c34085b21cfb23ecc1d85b539a8702afce5dc3562303836de03912f9ba4d67fe
+    # https://github.com/rancher/rke/releases/download/v1.8.6/rke_windows-amd64.exe
+    windows-amd64: sha256:178026e09f0993f977e56ede014150607cdfca984703417dbfe76585ee6ca993
+  v1.8.7:
+    # https://github.com/rancher/rke/releases/download/v1.8.7/rke_linux-amd64
+    linux-amd64: sha256:f07ac8fd921ba79f2277201ef5f601f9e729520b274622a36c59508202232ff4
+    # https://github.com/rancher/rke/releases/download/v1.8.7/rke_linux-arm
+    linux-arm: sha256:f30a58f6db92228140a65908e23ddf3146abc5d24aa0002e47705db6290c434c
+    # https://github.com/rancher/rke/releases/download/v1.8.7/rke_linux-arm64
+    linux-arm64: sha256:928a272de5ba2989cc22f93b66e2f50acd3fbc4989540278c7235c588d84ac9f
+    # https://github.com/rancher/rke/releases/download/v1.8.7/rke_darwin-amd64
+    darwin-amd64: sha256:6684ad85fad9762afab6f84bd54846209011d740f4f7cc545c7f8082903d44e3
+    # https://github.com/rancher/rke/releases/download/v1.8.7/rke_windows-386.exe
+    windows-386: sha256:0046ef86e466930a4ade2225c554ef2cda2cf902a8941dd1aa4318dd67eb67da
+    # https://github.com/rancher/rke/releases/download/v1.8.7/rke_windows-amd64.exe
+    windows-amd64: sha256:5b7671f76edc489cbf189d20794114115ec04273684fc6ce7e612c3ac7140c81
+  v1.8.8:
+    # https://github.com/rancher/rke/releases/download/v1.8.8/rke_linux-amd64
+    linux-amd64: sha256:49dde360e61419cc89199ab367ce5b4b4b5292e611f254245c5e63a043566f63
+    # https://github.com/rancher/rke/releases/download/v1.8.8/rke_linux-arm
+    linux-arm: sha256:7f5fb85572565ef374f86bab784739d32979390a1e15b6403a31aff28f118e24
+    # https://github.com/rancher/rke/releases/download/v1.8.8/rke_linux-arm64
+    linux-arm64: sha256:a15cd2e1ebf171b16194a4eb3a5209f7aac4717d6fcf21ea901038484c79ce7c
+    # https://github.com/rancher/rke/releases/download/v1.8.8/rke_darwin-amd64
+    darwin-amd64: sha256:2d07c696698f40403676c0492529fc54d85a99acb1dffd8c50512df89a75b7bc
+    # https://github.com/rancher/rke/releases/download/v1.8.8/rke_windows-386.exe
+    windows-386: sha256:e7e932345f44c6de3c620815767ac145a140f8172396696b13f5744a71dc9e36
+    # https://github.com/rancher/rke/releases/download/v1.8.8/rke_windows-amd64.exe
+    windows-amd64: sha256:ed6afdea0fbe3ff5b37f1e252f36a7a57dde54727b349844d4468c4e7ec9d61f
+  v1.8.9:
+    # https://github.com/rancher/rke/releases/download/v1.8.9/rke_linux-amd64
+    linux-amd64: sha256:1a34c00127040e1ab7c9eb17ddf8d636e97397ff8806408b1cbdca899455cc73
+    # https://github.com/rancher/rke/releases/download/v1.8.9/rke_linux-arm
+    linux-arm: sha256:814fe654f18197fcab55265c7c9f16ff8378439c7fba0623646d7ed9dd376f76
+    # https://github.com/rancher/rke/releases/download/v1.8.9/rke_linux-arm64
+    linux-arm64: sha256:b76713fddfe619ca719e9383e34df725f5eb5e74e2348c2fd0677c4f5a0d063a
+    # https://github.com/rancher/rke/releases/download/v1.8.9/rke_darwin-amd64
+    darwin-amd64: sha256:9d2092662dfa2cd1d381c47cca77385ec49bf3000ca0824601d1ec08058e5661
+    # https://github.com/rancher/rke/releases/download/v1.8.9/rke_windows-386.exe
+    windows-386: sha256:17dc5895f6d2815fcf0921cde645d17080c63f90ad918d9d4a55f27408981af1
+    # https://github.com/rancher/rke/releases/download/v1.8.9/rke_windows-amd64.exe
+    windows-amd64: sha256:038387440beca3541d6e2590502eb6631600b4fd3bea070ca4b26bc010741d53
+  v1.8.10:
+    # https://github.com/rancher/rke/releases/download/v1.8.10/rke_linux-amd64
+    linux-amd64: sha256:ebb1ceb05a55c068af4bf781b5f8e71804c581c4bf7cdaf3433f61f056fa1747
+    # https://github.com/rancher/rke/releases/download/v1.8.10/rke_linux-arm
+    linux-arm: sha256:bb56ee73ead3c50aa5cf93db3c7ceed5417a0f884ddfb25bad8dd9e81da0e2b2
+    # https://github.com/rancher/rke/releases/download/v1.8.10/rke_linux-arm64
+    linux-arm64: sha256:06d47d20066ba3047dad552b657aa5e9c68b2eba2badb21f61031d1669a92c66
+    # https://github.com/rancher/rke/releases/download/v1.8.10/rke_darwin-amd64
+    darwin-amd64: sha256:be70113fe0f6ebe97f9eaa541357fd8b272767d94a96a70027bef899cdd923ae
+    # https://github.com/rancher/rke/releases/download/v1.8.10/rke_windows-386.exe
+    windows-386: sha256:bfc934e926f484c89b6d8077dbb6b8ae6cca53050a3acd13f5a4734a2ab16019
+    # https://github.com/rancher/rke/releases/download/v1.8.10/rke_windows-amd64.exe
+    windows-amd64: sha256:9e7f956b7be9549a373be6d92e88cd754630fe36f78e4d10c4d970dc4ee83321
+  v1.8.11:
+    # https://github.com/rancher/rke/releases/download/v1.8.11/rke_linux-amd64
+    linux-amd64: sha256:b095de4029503fb4508a65aa69abd7f3abf4526a360a6c4a4686ac9caf9550b9
+    # https://github.com/rancher/rke/releases/download/v1.8.11/rke_linux-arm
+    linux-arm: sha256:1eeb01ee658f5f8e0f079f25382d8a1bff448e496e33b7ec4c9f50d317c90024
+    # https://github.com/rancher/rke/releases/download/v1.8.11/rke_linux-arm64
+    linux-arm64: sha256:264d5f8fcbc9bd9dc1625065e3ca8472ca8e698c32a75e802ddc985b5afe2f09
+    # https://github.com/rancher/rke/releases/download/v1.8.11/rke_darwin-amd64
+    darwin-amd64: sha256:98716aea3c6a31592b4f86444ea0d9a12ffc80646089293874ee6af523dd7248
+    # https://github.com/rancher/rke/releases/download/v1.8.11/rke_windows-386.exe
+    windows-386: sha256:661be1962183ef696839ca06f184bc2b19c5bb7522c829fb30b7e38d4e6a01f6
+    # https://github.com/rancher/rke/releases/download/v1.8.11/rke_windows-amd64.exe
+    windows-amd64: sha256:ee9b1690e4db8feadd13084f188690bf479b7f03f082cc19f4140ef57cccb6e5
+  v1.8.12:
+    # https://github.com/rancher/rke/releases/download/v1.8.12/rke_linux-amd64
+    linux-amd64: sha256:eea7e6f51e65ceb8afb8703c1bbcf4f8dc6723d2e778eef0de0999aed92002d7
+    # https://github.com/rancher/rke/releases/download/v1.8.12/rke_linux-arm
+    linux-arm: sha256:20a0e4598d1c45fdf3640caa077fa04afb97b36729b814bae9a06784547ef8ef
+    # https://github.com/rancher/rke/releases/download/v1.8.12/rke_linux-arm64
+    linux-arm64: sha256:644bd0127ac9570af11351548ce59c43a3ef930085acc677ed24647ded821898
+    # https://github.com/rancher/rke/releases/download/v1.8.12/rke_darwin-amd64
+    darwin-amd64: sha256:c628a92ee71901d5541047108c019be19470153603a22505764d164f6ef1a69e
+    # https://github.com/rancher/rke/releases/download/v1.8.12/rke_windows-386.exe
+    windows-386: sha256:467d43d2f814a8d68b5cd6e9dc601e16e49e7de007ba943655e173fee376828a
+    # https://github.com/rancher/rke/releases/download/v1.8.12/rke_windows-amd64.exe
+    windows-amd64: sha256:2070ae76f6304c00d64e2a79a39fe1680c57d31b04e9e8b9607332118fc16d66
+  v1.8.13:
+    # https://github.com/rancher/rke/releases/download/v1.8.13/rke_linux-amd64
+    linux-amd64: sha256:5954b201f2a8b09ae394138eee762df5692441e24f117dcac48028297b806820
+    # https://github.com/rancher/rke/releases/download/v1.8.13/rke_linux-arm
+    linux-arm: sha256:559aa18aaeabdebb43ecaacd5885a9659652aebb28ba2e364adc3c2852e141e8
+    # https://github.com/rancher/rke/releases/download/v1.8.13/rke_linux-arm64
+    linux-arm64: sha256:a029e2202fdc7c55f2c7b7b731486f745a0dbb07c6c50cd5deec46fdeb389038
+    # https://github.com/rancher/rke/releases/download/v1.8.13/rke_darwin-amd64
+    darwin-amd64: sha256:e2334ea48e6841a1520e22740a23b92ff38cf7f4b8a9c546af24968b4727e7e7
+    # https://github.com/rancher/rke/releases/download/v1.8.13/rke_windows-386.exe
+    windows-386: sha256:575936c1a661526113ce530312e4d7b70c2e4ffcccf59c2c7f8ea942df81dc6a
+    # https://github.com/rancher/rke/releases/download/v1.8.13/rke_windows-amd64.exe
+    windows-amd64: sha256:ecfaa53d6f993b3a9d755dc7f72c5fc422906164ade2fc60b6f0014accc4d94c
+  v1.8.14:
+    # https://github.com/rancher/rke/releases/download/v1.8.14/rke_linux-amd64
+    linux-amd64: sha256:d7abf5515d85e44aa58aa33994857781904eafc0e1f183aeebc978f5f8199667
+    # https://github.com/rancher/rke/releases/download/v1.8.14/rke_linux-arm
+    linux-arm: sha256:4095be5f5949351d9f2015d57bd3eec5ffa1c67b0a4eab54d5e977faacd39174
+    # https://github.com/rancher/rke/releases/download/v1.8.14/rke_linux-arm64
+    linux-arm64: sha256:aa1d048391e7f8928fc32baf2efe5c6e66e943550592eb7882b9e0fcd92c0c5d
+    # https://github.com/rancher/rke/releases/download/v1.8.14/rke_darwin-amd64
+    darwin-amd64: sha256:58a8081f6e8c854bec276b45d05c6f91aa14afc5a18f68a3af7018f4da7d7401
+    # https://github.com/rancher/rke/releases/download/v1.8.14/rke_windows-386.exe
+    windows-386: sha256:d7b7419bd0b734c1f5f6e926d53129807bb43fbda62c3e9586287f682ebdd5f8
+    # https://github.com/rancher/rke/releases/download/v1.8.14/rke_windows-amd64.exe
+    windows-amd64: sha256:a0330d3cee8d991036342224a74841ba0864a625190e43a56024ef03b62a9d8f
